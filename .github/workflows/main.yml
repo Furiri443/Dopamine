@@ -142,6 +142,17 @@ jobs:
           export THEOS="${BASEDIR}/theos"
           gmake -j$(sysctl -n hw.logicalcpu) NIGHTLY=1
 
+      - name: Check bundle load paths
+        run: |
+          set -x
+          # A framework inherits libjailbreak.dylib's own install name,
+          # @loader_path/libjailbreak.dylib, and for a framework that path is its
+          # own directory, where nothing is embedded: Terminus built, installed,
+          # downloaded the IPSW and then died in dlopen because of it. Nothing in
+          # a link step notices, so the bundle is checked here.
+          python3 ../Cyanide-terminus/tools/chain/check_bundle_load_paths.py \
+            Application/Dopamine.ipa
+
       - name: Upload Artifact
         id: dopamine-latest-upload
         uses: actions/upload-artifact@main
