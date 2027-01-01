@@ -2788,6 +2788,7 @@
 					"$(inherited)",
 					"$(SRCROOT)/../../Cyanide-terminus/Cyanide/terminus/sources/kaslr",
 					"$(SRCROOT)/../../Cyanide-terminus/Cyanide/terminus/third_party/libgrabkernel2/include",
+					"$(SRCROOT)/../../Cyanide-terminus/Cyanide/terminus/third_party/partial/include",
 				);
 				INFOPLIST_FILE = "$(SRCROOT)/../../Cyanide-terminus/Cyanide/kexploit/Terminus/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = Termius;
@@ -2828,6 +2829,7 @@
 					"$(inherited)",
 					"$(SRCROOT)/../../Cyanide-terminus/Cyanide/terminus/sources/kaslr",
 					"$(SRCROOT)/../../Cyanide-terminus/Cyanide/terminus/third_party/libgrabkernel2/include",
+					"$(SRCROOT)/../../Cyanide-terminus/Cyanide/terminus/third_party/partial/include",
 				);
 				INFOPLIST_FILE = "$(SRCROOT)/../../Cyanide-terminus/Cyanide/kexploit/Terminus/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = Termius;
