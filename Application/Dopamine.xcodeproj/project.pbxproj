@@ -253,6 +253,15 @@
 		8CF3E8662F72D57800931CA8 /* DarkSword.m in Sources */ = {isa = PBXBuildFile; fileRef = 8CF3E85B2F72D50200931CA8 /* DarkSword.m */; };
 		8CF3E8672F72DD9400931CA8 /* DarkSword.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8CF3E8582F72D45800931CA8 /* DarkSword.framework */; };
 		8CF3E8682F72DD9400931CA8 /* DarkSword.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 8CF3E8582F72D45800931CA8 /* DarkSword.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		5B7AC000000000000000A001 /* sptm_bypass.c in Sources */ = {isa = PBXBuildFile; fileRef = 5B7AC000000000000000A011 /* sptm_bypass.c */; };
+		5B7AC000000000000000A002 /* gfx_g13.c in Sources */ = {isa = PBXBuildFile; fileRef = 5B7AC000000000000000A013 /* gfx_g13.c */; };
+		5B7AC000000000000000A003 /* sptm_bypass.h in Headers */ = {isa = PBXBuildFile; fileRef = 5B7AC000000000000000A010 /* sptm_bypass.h */; };
+		5B7AC000000000000000A004 /* gfx_g13.h in Headers */ = {isa = PBXBuildFile; fileRef = 5B7AC000000000000000A012 /* gfx_g13.h */; };
+		5B7AC000000000000000A005 /* SPTMBypass.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5B7AC000000000000000A014 /* SPTMBypass.framework */; };
+		5B7AC000000000000000A006 /* SPTMBypass.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 5B7AC000000000000000A014 /* SPTMBypass.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		5B7AC000000000000000A007 /* libjailbreak.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 8C3B2E03301BC1F400C979A6 /* libjailbreak.dylib */; platformFilter = ios; };
+		5B7AC000000000000000A008 /* libjailbreak.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 8C3B2E03301BC1F400C979A6 /* libjailbreak.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		5B7AC000000000000000A009 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3165D0063020A584002737DA /* IOKit.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -326,9 +335,27 @@
 			remoteGlobalIDString = 8CF3E8362F72D45800931CA8;
 			remoteInfo = DarkSword;
 		};
+		5B7AC000000000000000A051 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8C71980D2ABF0E82003C6658 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5B7AC000000000000000A030;
+			remoteInfo = SPTMBypass;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
+		5B7AC000000000000000A036 /* Embed Libraries */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				5B7AC000000000000000A008 /* libjailbreak.dylib in Embed Libraries */,
+			);
+			name = "Embed Libraries";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		2F11A32D301C007700C1C9F0 /* Embed Libraries */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
@@ -378,6 +405,7 @@
 				2F11A32F301C00FF00C1C9F0 /* momentarius.framework in Embed Frameworks */,
 				8C5FA8EB2BDD36BF008C246F /* multicast_bytecopy.framework in Embed Frameworks */,
 				3165CFD63020A516002737DA /* Titan.framework in Embed Frameworks */,
+				5B7AC000000000000000A006 /* SPTMBypass.framework in Embed Frameworks */,
 				8C05B0152B631738001A7CF3 /* badRecovery.framework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
@@ -697,6 +725,12 @@
 		8CF3E85B2F72D50200931CA8 /* DarkSword.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DarkSword.m; sourceTree = "<group>"; };
 		8CF3E85E2F72D51200931CA8 /* DarkSword.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DarkSword.h; sourceTree = "<group>"; };
 		C075B0CB2B8F2BCE009A26BB /* th */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = th; path = th.lproj/Localizable.strings; sourceTree = "<group>"; };
+		5B7AC000000000000000A010 /* sptm_bypass.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = sptm_bypass.h; sourceTree = "<group>"; };
+		5B7AC000000000000000A011 /* sptm_bypass.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = sptm_bypass.c; sourceTree = "<group>"; };
+		5B7AC000000000000000A012 /* gfx_g13.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = gfx_g13.h; sourceTree = "<group>"; };
+		5B7AC000000000000000A013 /* gfx_g13.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = gfx_g13.c; sourceTree = "<group>"; };
+		5B7AC000000000000000A014 /* SPTMBypass.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = SPTMBypass.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5B7AC000000000000000A015 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -825,6 +859,7 @@
 				8C029F662B4E2E970071DE58 /* libcompression.tbd in Frameworks */,
 				8C58E5592B7EAF8000E3ADAA /* CoreServices.framework in Frameworks */,
 				8CF3E8672F72DD9400931CA8 /* DarkSword.framework in Frameworks */,
+				5B7AC000000000000000A005 /* SPTMBypass.framework in Frameworks */,
 				8C4ABEB62B52094100B43C9B /* libjailbreak.dylib in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -846,6 +881,15 @@
 				8CF3E8502F72D45800931CA8 /* IOSurface.framework in Frameworks */,
 				8CF3E8512F72D45800931CA8 /* IOKit.framework in Frameworks */,
 				8CF3E8522F72D45800931CA8 /* libjailbreak.dylib in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5B7AC000000000000000A033 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B7AC000000000000000A009 /* IOKit.framework in Frameworks */,
+				5B7AC000000000000000A007 /* libjailbreak.dylib in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1040,6 +1084,18 @@
 				3165D0023020A579002737DA /* Titan.m */,
 			);
 			path = Titan;
+			sourceTree = "<group>";
+		};
+		5B7AC000000000000000A020 /* SPTMBypass */ = {
+			isa = PBXGroup;
+			children = (
+				5B7AC000000000000000A015 /* Info.plist */,
+				5B7AC000000000000000A012 /* gfx_g13.h */,
+				5B7AC000000000000000A013 /* gfx_g13.c */,
+				5B7AC000000000000000A010 /* sptm_bypass.h */,
+				5B7AC000000000000000A011 /* sptm_bypass.c */,
+			);
+			path = SPTMBypass;
 			sourceTree = "<group>";
 		};
 		3165CFDD3020A553002737DA /* exploit */ = {
@@ -1340,6 +1396,7 @@
 				8C3B2DEE301BC05200C979A6 /* ClearSword.framework */,
 				2F11A31D301BFDAE00C1C9F0 /* momentarius.framework */,
 				3165CFCF3020A516002737DA /* Titan.framework */,
+				5B7AC000000000000000A014 /* SPTMBypass.framework */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -1367,6 +1424,7 @@
 			isa = PBXGroup;
 			children = (
 				3165CFDC3020A547002737DA /* Titan */,
+				5B7AC000000000000000A020 /* SPTMBypass */,
 				2F11A320301BFE5200C1C9F0 /* momentarius */,
 				8CF3E8352F72D44700931CA8 /* DarkSword */,
 				8C05AFFD2B631443001A7CF3 /* badRecovery */,
@@ -1600,6 +1658,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		5B7AC000000000000000A031 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B7AC000000000000000A003 /* sptm_bypass.h in Headers */,
+				5B7AC000000000000000A004 /* gfx_g13.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
@@ -1773,6 +1840,7 @@
 				8C3B2E00301BC18300C979A6 /* PBXTargetDependency */,
 				2F11A331301C00FF00C1C9F0 /* PBXTargetDependency */,
 				3165CFD43020A516002737DA /* PBXTargetDependency */,
+				5B7AC000000000000000A050 /* PBXTargetDependency */,
 			);
 			name = Dopamine;
 			packageProductDependencies = (
@@ -1818,6 +1886,28 @@
 			name = DarkSword;
 			productName = multicast_bytecopy;
 			productReference = 8CF3E8582F72D45800931CA8 /* DarkSword.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		5B7AC000000000000000A030 /* SPTMBypass */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5B7AC000000000000000A040 /* Build configuration list for PBXNativeTarget "SPTMBypass" */;
+			buildPhases = (
+				5B7AC000000000000000A031 /* Headers */,
+				5B7AC000000000000000A032 /* Sources */,
+				5B7AC000000000000000A033 /* Frameworks */,
+				5B7AC000000000000000A034 /* Resources */,
+				5B7AC000000000000000A035 /* ShellScript */,
+				5B7AC000000000000000A036 /* Embed Libraries */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SPTMBypass;
+			packageProductDependencies = (
+			);
+			productName = SPTMBypass;
+			productReference = 5B7AC000000000000000A014 /* SPTMBypass.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 /* End PBXNativeTarget section */
@@ -1910,6 +2000,7 @@
 				8C3B2DED301BC05200C979A6 /* ClearSword */,
 				2F11A313301BFDAE00C1C9F0 /* momentarius */,
 				3165CFCE3020A516002737DA /* Titan */,
+				5B7AC000000000000000A030 /* SPTMBypass */,
 			);
 		};
 /* End PBXProject section */
@@ -2018,9 +2109,33 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		5B7AC000000000000000A034 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
+		5B7AC000000000000000A035 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "install_name_tool -change \"@loader_path/libjailbreak.dylib\" \"@executable_path/libjailbreak.dylib\" \"$BUILT_PRODUCTS_DIR/$EXECUTABLE_PATH\"\n";
+		};
 		2F11A319301BFDAE00C1C9F0 /* ShellScript */ = {
 			isa = PBXShellScriptBuildPhase;
 			alwaysOutOfDate = 1;
@@ -2344,6 +2459,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		5B7AC000000000000000A032 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B7AC000000000000000A001 /* sptm_bypass.c in Sources */,
+				5B7AC000000000000000A002 /* gfx_g13.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -2396,6 +2520,11 @@
 			isa = PBXTargetDependency;
 			target = 8CF3E8362F72D45800931CA8 /* DarkSword */;
 			targetProxy = 8CF3E8692F72DD9400931CA8 /* PBXContainerItemProxy */;
+		};
+		5B7AC000000000000000A050 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5B7AC000000000000000A030 /* SPTMBypass */;
+			targetProxy = 5B7AC000000000000000A051 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -3294,6 +3423,78 @@
 			};
 			name = Release;
 		};
+		5B7AC000000000000000A041 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = "";
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(SRCROOT)/Dopamine/Exploits/SPTMBypass/Info.plist";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = com.opa334.SPTMBypass;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		5B7AC000000000000000A042 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = "";
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(SRCROOT)/Dopamine/Exploits/SPTMBypass/Info.plist";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = com.opa334.SPTMBypass;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -3392,6 +3593,15 @@
 			buildConfigurations = (
 				8CF3E8562F72D45800931CA8 /* Debug */,
 				8CF3E8572F72D45800931CA8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5B7AC000000000000000A040 /* Build configuration list for PBXNativeTarget "SPTMBypass" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5B7AC000000000000000A041 /* Debug */,
+				5B7AC000000000000000A042 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
