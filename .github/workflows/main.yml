@@ -23,6 +23,14 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
+env:
+  # The Terminus target compiles the kernel-exploit seam, the krw/kaslr sources
+  # and the ANE .hwx resources out of the Cyanide tree. The project references
+  # them as ../../Cyanide-terminus relative to Application/, so that checkout has
+  # to sit next to this workspace, not inside it.
+  CYANIDE_REPO: Furiri443/Cyanide-terminus
+  CYANIDE_BRANCH: main
+
 jobs:
   build:
     runs-on: macos-latest
@@ -36,6 +44,20 @@ jobs:
         uses: actions/checkout@main
         with:
             submodules: recursive
+
+      - name: Checkout Cyanide-terminus
+        run: |
+          set -x
+          test -d ../Cyanide-terminus ||
+            git clone --depth 1 --branch "${CYANIDE_BRANCH}" \
+              "https://github.com/${CYANIDE_REPO}.git" ../Cyanide-terminus
+          # Fail here, with the path named, rather than as five "file cannot be
+          # found" errors out of the Terminus target later on.
+          for f in Cyanide/kexploit/Terminus/Info.plist \
+                   Cyanide/kexploit/terminus_dopamine.c \
+                   Cyanide/terminus/resources/zero_template.hwx; do
+            test -f "../Cyanide-terminus/$f" || { echo "missing $f"; exit 1; }
+          done
 
       - name: Install Procursus
         uses: dhinakg/procursus-action@main
