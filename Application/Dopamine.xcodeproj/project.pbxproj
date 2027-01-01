@@ -2785,6 +2785,7 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
 					"$(SRCROOT)/../../Cyanide-terminus/Cyanide/terminus/sources/kaslr",
 					"$(SRCROOT)/../../Cyanide-terminus/Cyanide/terminus/third_party/libgrabkernel2/include",
 				);
@@ -2823,6 +2824,7 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
 					"$(SRCROOT)/../../Cyanide-terminus/Cyanide/terminus/sources/kaslr",
 					"$(SRCROOT)/../../Cyanide-terminus/Cyanide/terminus/third_party/libgrabkernel2/include",
 				);
