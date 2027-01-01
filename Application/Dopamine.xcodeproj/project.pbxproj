@@ -39,6 +39,8 @@
 		5B7AC000000000000000B13E /* zero_h18_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = 5B7AC000000000000000B11D /* zero_h18_template.hwx */; };
 		5B7AC000000000000000B13F /* zero_s6_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = 5B7AC000000000000000B11E /* zero_s6_template.hwx */; };
 		5B7AC000000000000000B140 /* zero_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = 5B7AC000000000000000B11F /* zero_template.hwx */; };
+		5B7AC000000000000000B141 /* duo_milestone.m in Sources */ = {isa = PBXBuildFile; fileRef = 5B7AC000000000000000B144 /* duo_milestone.m */; };
+		5B7AC000000000000000B143 /* libpartial.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 51AB98D92BBF44390042EA7B /* libpartial.a */; };
 		5B7AC000000000000000B00B /* Terminus.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 5B7AC000000000000000B000 /* Terminus.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		5B7AC000000000000000B00C /* libjailbreak.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 8C3B2E03301BC1F400C979A6 /* libjailbreak.dylib */; platformFilter = ios; };
 		040622AA2B77FE8E00393AAD /* DOPkgManagerPickerViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 040622A92B77FE8E00393AAD /* DOPkgManagerPickerViewController.m */; };
@@ -468,6 +470,7 @@
 		5B7AC000000000000000B109 /* krw_socket.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = krw_socket.m; path = ../../Cyanide-terminus/Cyanide/terminus/sources/krw/krw_socket.m; sourceTree = SOURCE_ROOT; };
 		5B7AC000000000000000B10A /* krw_util.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = krw_util.m; path = ../../Cyanide-terminus/Cyanide/terminus/sources/krw/krw_util.m; sourceTree = SOURCE_ROOT; };
 		5B7AC000000000000000B10B /* rc_layout.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = rc_layout.m; path = ../../Cyanide-terminus/Cyanide/terminus/sources/krw/rc_layout.m; sourceTree = SOURCE_ROOT; };
+		5B7AC000000000000000B144 /* duo_milestone.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = duo_milestone.m; path = ../../Cyanide-terminus/Cyanide/terminus/sources/krw/duo_milestone.m; sourceTree = SOURCE_ROOT; };
 		5B7AC000000000000000B10C /* target.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = target.m; path = ../../Cyanide-terminus/Cyanide/terminus/sources/krw/target.m; sourceTree = SOURCE_ROOT; };
 		5B7AC000000000000000B10D /* target_profile.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = target_profile.m; path = ../../Cyanide-terminus/Cyanide/terminus/sources/krw/target_profile.m; sourceTree = SOURCE_ROOT; };
 		5B7AC000000000000000B10E /* transport.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = transport.m; path = ../../Cyanide-terminus/Cyanide/terminus/sources/krw/transport.m; sourceTree = SOURCE_ROOT; };
@@ -856,6 +859,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				5B7AC000000000000000B00C /* libjailbreak.dylib in Frameworks */,
+				5B7AC000000000000000B143 /* libpartial.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -2483,6 +2487,7 @@
 				5B7AC000000000000000B12A /* krw_socket.m */,
 				5B7AC000000000000000B12B /* krw_util.m */,
 				5B7AC000000000000000B12C /* rc_layout.m */,
+				5B7AC000000000000000B141 /* duo_milestone.m in Sources */,
 				5B7AC000000000000000B12D /* target.m */,
 				5B7AC000000000000000B12E /* target_profile.m */,
 				5B7AC000000000000000B12F /* transport.m */,
