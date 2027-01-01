@@ -87,16 +87,32 @@ jobs:
       - name: Build and Install trustcache
         run: |
           set -x
-          # A host tool: build it for the runner's own architecture. Pinning
-          # -arch arm64 links against a libcrypto the Intel image does not ship
-          # ("symbol(s) not found for architecture arm64") and there is nothing
-          # to gain from a cross build that only runs a few steps later.
+          # trustcache is a host tool: it is copied into /opt/procursus/bin and
+          # run on this machine a few steps later, so it has to be built for
+          # the machine rather than for a fixed arch.
+          #
+          # That is not the same as the arch the compiler defaults to. The
+          # macOS runners start the step's shell under Rosetta even on the
+          # arm64 image, so clang targets x86_64 while Homebrew's /opt/homebrew
+          # holds arm64 dylibs, and the link dies on "found architecture
+          # 'arm64', required architecture 'x86_64'". `uname -m` reports
+          # x86_64 for the same reason and cannot be used. hw.optional.arm64
+          # asks the kernel what the hardware is, which is what we want.
+          uname -m
+          sysctl -n hw.optional.arm64 || true
+          if [ "$(sysctl -n hw.optional.arm64 2>/dev/null)" = "1" ]; then
+            HOST_ARCH=arm64
+          else
+            HOST_ARCH=x86_64
+          fi
+          echo "HOST_ARCH=$HOST_ARCH"
           brew install openssl@3
           git clone https://github.com/CRKatri/trustcache
           cd trustcache
-          export CFLAGS="$CFLAGS -I$(brew --prefix openssl@3)/include"
-          export LDFLAGS="$LDFLAGS -L$(brew --prefix openssl@3)/lib"
+          export CFLAGS="$CFLAGS -I$(brew --prefix openssl@3)/include -arch $HOST_ARCH"
+          export LDFLAGS="$LDFLAGS -L$(brew --prefix openssl@3)/lib -arch $HOST_ARCH"
           gmake -j$(sysctl -n hw.logicalcpu) OPENSSL=1
+          lipo -archs trustcache
           sudo cp trustcache /opt/procursus/bin/
 
       - name: Set Environment Variables
