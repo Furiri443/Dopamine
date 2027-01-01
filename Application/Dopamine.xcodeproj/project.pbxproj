@@ -808,6 +808,7 @@
 		5B7AC000000000000000A011 /* sptm_bypass.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = sptm_bypass.c; sourceTree = "<group>"; };
 		5B7AC000000000000000A012 /* gfx_g13.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = gfx_g13.h; sourceTree = "<group>"; };
 		5B7AC000000000000000A013 /* gfx_g13.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = gfx_g13.c; sourceTree = "<group>"; };
+		5B7AC000000000000000A016 /* exploit_log.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = exploit_log.h; sourceTree = "<group>"; };
 		5B7AC000000000000000A014 /* SPTMBypass.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = SPTMBypass.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		5B7AC000000000000000A015 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -1221,6 +1222,7 @@
 				5B7AC000000000000000A015 /* Info.plist */,
 				5B7AC000000000000000A012 /* gfx_g13.h */,
 				5B7AC000000000000000A013 /* gfx_g13.c */,
+				5B7AC000000000000000A016 /* exploit_log.h */,
 				5B7AC000000000000000A010 /* sptm_bypass.h */,
 				5B7AC000000000000000A011 /* sptm_bypass.c */,
 			);
